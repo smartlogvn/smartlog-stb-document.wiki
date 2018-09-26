@@ -1,7 +1,7 @@
 | Service     | Function | Action                |
 | ----------- | -------- | --------------------- |
-| `Bidding`   |          |                       |
-|             | `bid`    |                       |
+| Bidding     |          |                       |
+|             | bid      |                       |
 |             |          | accept_bid            |
 |             |          | delete_bid            |
 |             |          | update_price          |
@@ -10,14 +10,14 @@
 |             |          | read_bid              |
 |             |          | accept_swap_container |
 |             |          | deny_swap_container   |
-|             | `order`  |                       |
+|             | order    |                       |
 |             |          | create_order          |
 |             |          | update_order          |
 |             |          | delete_order          |
 |             |          | cancel_order          |
 |             |          | read_order            |
-| `Localtion` |          |                       |
-|             | `manage` |                       |
+| Localtion   |          |                       |
+|             | manage   |                       |
 |             |          | create_location       | 
 |             |          | update_location       | 
 |             |          | delete_location       | 
