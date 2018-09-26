@@ -1,4 +1,4 @@
-***Roles and Actions***
+
 | Role            | Action                |
 |-----------------|-----------------------|
 | admin_bid       | accept_bid            |
