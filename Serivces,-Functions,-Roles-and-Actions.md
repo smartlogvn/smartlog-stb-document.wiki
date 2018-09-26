@@ -39,7 +39,7 @@
 | viewer_bid      | accept_bid            |
 |                 | read_order            |
 | viewer_location | read_location         |
-| ----------- | -------- | --------------------- | ------------ |
+| ----------- | -------- |
 
 
 | Service     | Function | Action                | Role |
