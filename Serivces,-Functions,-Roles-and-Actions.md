@@ -26,7 +26,8 @@
 
 | Role            | Action                |
 |-----------------|-----------------------|
-| admin_bid       | accept_bid            |
+| admin_bid       |                       |
+|                 | accept_bid            |
 |                 | delete_bid            |
 |                 | update_price          |
 |                 | cancel_bid            |
@@ -37,30 +38,38 @@
 |                 | delete_order          |
 |                 | cancel_order          |
 |                 | read_order            |
-| admin_location  | create_location       |
+| admin_location  |                       |
+|                 | create_location       |
 |                 | update_location       |
 |                 | delete_location       |
 |                 | read_location         |
-| bidder_bid      | delete_bid            |
+| bidder_bid      |                       |
+|                 | delete_bid            |
 |                 | update_price          |
 |                 | cancel_bid            |
 |                 | create_bid            |
 |                 | read_bid              |
 |                 | read_order            |
-| carrier_bid     | accept_swap_container |
+| carrier_bid     |                       |
+|                 | accept_swap_container |
 |                 | deny_swap_container   |
-| editor_bid      | accept_bid            |
+| editor_bid      |                       |
+|                 | accept_bid            |
 |                 | update_price          |
 |                 | read_order            |
-| editor_location | update_location       |
+| editor_location |                       |
+|                 | update_location       |
 |                 | read_location         |
-| owner_bid       | accept_bid            |
+| owner_bid       |                       |
+|                 | accept_bid            |
 |                 | read_bid              |
 |                 | create_order          |
 |                 | update_order          |
 |                 | delete_order          |
 |                 | cancel_order          |
 |                 | read_order            |
-| viewer_bid      | accept_bid            |
+| viewer_bid      |                       |
+|                 | accept_bid            |
 |                 | read_order            |
-| viewer_location | read_location         |
+| viewer_location |                       |
+|                 | read_location         |
